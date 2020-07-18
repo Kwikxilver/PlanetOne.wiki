@@ -55,9 +55,9 @@ Tested and working on Minecraft Java Edition version 1.16.1.
 
 > Originally created as a modpack server for Kwikxilver and friends, this pack was opened up to the wider server in May 2020. It saw some activity before being taken offline. One notable fact is that towards the end, the entirety of all server players had become vampires and the world was basically in perpetual night.
 
-**World Download (zip):** [https://drive.google.com/file/d/1jhY4zAiuKFJrNVttDIA2P3aNCsfV44W8/view?usp=sharing](https://drive.google.com/file/d/1jhY4zAiuKFJrNVttDIA2P3aNCsfV44W8/view?usp=sharing)
+**World Download (zip):** Unavailable
 
-**Size:** 286 MB
+**Size:** Unknown
 
 **Modpack link:** [https://www.curseforge.com/minecraft/modpacks/mc-eternal-lite#](https://www.curseforge.com/minecraft/modpacks/mc-eternal-lite#)
 
