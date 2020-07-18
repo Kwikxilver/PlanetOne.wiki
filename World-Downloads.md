@@ -1,7 +1,7 @@
 
 # MC Eternal Lite (May - July 2020)
 
-**World Download (zip): **[https://drive.google.com/file/d/1jhY4zAiuKFJrNVttDIA2P3aNCsfV44W8/view?usp=sharing](https://drive.google.com/file/d/1jhY4zAiuKFJrNVttDIA2P3aNCsfV44W8/view?usp=sharing)
+**World Download (zip):** [https://drive.google.com/file/d/1jhY4zAiuKFJrNVttDIA2P3aNCsfV44W8/view?usp=sharing](https://drive.google.com/file/d/1jhY4zAiuKFJrNVttDIA2P3aNCsfV44W8/view?usp=sharing)
 
 **Modpack link:** [https://www.curseforge.com/minecraft/modpacks/mc-eternal-lite#](https://www.curseforge.com/minecraft/modpacks/mc-eternal-lite#)
 
