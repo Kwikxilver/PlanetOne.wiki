@@ -7,5 +7,4 @@ Our current iteration is Season 2, running Java Edition 1.16.1.
 For immediate support and questions [please join our Discord Server by clicking here.](https://discord.gg/6ggUbJX)
 
 Have fun!
-
 - Kwikxilver, Owner
