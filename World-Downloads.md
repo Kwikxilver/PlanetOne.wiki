@@ -1,3 +1,18 @@
+**Quick Links:**
+* Infinity Evolved
+* Season 1
+* Season 1.5
+* MC Eternal
+* Season 2
+
+# Infinity Evolved (? - April 2019)
+
+> Planet One's original form, a world for the FTB Infinity Evolved modpack. This map marked the birth of our community out of a group of friends playing together under one roof.
+
+**World Download (zip):** Currently unavailable.
+
+**Size:** Unknown
+
 # Planet One Season 1 (April 2019 - February 2020)
 
 > The original iteration of Planet One's vanilla world, Season 1 offered more traditional Minecraft gameplay and shifted more towards Hermitcraft-style bases and shops. This iteration marked the birth of the gold-based economy, which was quickly exploited and became meaningless due to a lack of restrictions on the supply of gold. Nevertheless it is still the most long-running and often fondly remembered iteration of Planet One, owing to the large amount of builds contained on the map.
