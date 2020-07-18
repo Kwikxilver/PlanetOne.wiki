@@ -19,7 +19,7 @@ Planet One has had many iterations over its history. For those interested in our
 
 > The original iteration of Planet One's vanilla world, Season 1 offered more traditional Minecraft gameplay and shifted more towards Hermitcraft-style bases and shops. This iteration marked the birth of the gold-based economy, which was quickly exploited and became meaningless due to a lack of restrictions on the supply of gold. Nevertheless it is still the most long-running and often fondly remembered iteration of Planet One, owing to the large amount of builds contained on the map.
 
-**World Download (zip):** 
+**World Download (zip):** [https://drive.google.com/file/d/1nylLz1GSKdW_MrQDvdgYGbGxTAxwFXnT/view?usp=sharing](https://drive.google.com/file/d/1nylLz1GSKdW_MrQDvdgYGbGxTAxwFXnT/view?usp=sharing)
 
 **Size:** 3.66 GB
 
@@ -37,7 +37,7 @@ Tested and working on Minecraft Java Edition version 1.16.1.
 
 > Season 1.5 was a test instance used to bug-check and experiment with plugins for Season 2. This iteration was Towny-focused, experimenting with many elements of the economy and Hidden Ore. This iteration is notable for its higher focus on PvP and Raiding, as this was allowed in unclaimed areas. Notable towns in this season were Bean Cave, Hydra, and Horseshoe.
 
-**World Download (zip):** 
+**World Download (zip):** [https://drive.google.com/file/d/1zyMvrszWMIhYxF7RDR5mEc_DCNRCdTAf/view?usp=sharing](https://drive.google.com/file/d/1zyMvrszWMIhYxF7RDR5mEc_DCNRCdTAf/view?usp=sharing)
 
 **Size:** 778 MB
 
