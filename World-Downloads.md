@@ -1,6 +1,9 @@
 # Planet One Season 1 (April 2019 - February 2020)
 
+> The original iteration of Planet One's vanilla world, this world offered more traditional Minecraft gameplay and shifted more towards Hermitcraft-style bases and shops. This iteration marked the birth of the gold-based economy, which was quickly exploited and became meaningless due to a lack of restrictions on the supply of gold. Nevertheless it is still the most long-running and often fondly remembered iteration of Planet One, owing to the large amount of builds contained on the map.
+
 **World Download (zip):** 
+
 **Size:** 3.66 GB
 
 Tested and working on Minecraft Java Edition version 1.16.1.
@@ -11,8 +14,25 @@ Tested and working on Minecraft Java Edition version 1.16.1.
 
 3. Launch Minecraft, and you should be able to load the world in Single Player.
 
+# Planet One Season 1.5 (March 2020 - April 2020)
+
+> Season 1.5 was a test instance used to bug-check and experiment with plugins for Season 2. This iteration was Towny-focused, experimenting with many elements of the economy and Hidden Ore. This iteration is notable for its higher focus on PvP and Raiding, as this was allowed in unclaimed areas. Notable towns in this season were Bean Cave, Hydra, and Horseshoe.
+
+**World Download (zip):** 
+
+**Size:** 3.66 GB
+
+Tested and working on Minecraft Java Edition version 1.16.1.
+
+1. Download and unzip, you should find a folder called "Season1_world".
+
+2. Open the Saves folder of your Minecraft instance, and drop the world in there.
+
+3. Launch Minecraft, and you should be able to load the world in Single Player.
 
 # MC Eternal Lite (May - July 2020)
+
+> Originally created as a modpack server for Kwikxilver and friends, this pack was opened up to the wider server in May 2020. It saw some activity before being taken offline. One notable fact is that towards the end, the entirety of all server players had become vampires and the world was basically in perpetual night.
 
 **World Download (zip):** [https://drive.google.com/file/d/1jhY4zAiuKFJrNVttDIA2P3aNCsfV44W8/view?usp=sharing](https://drive.google.com/file/d/1jhY4zAiuKFJrNVttDIA2P3aNCsfV44W8/view?usp=sharing)
 
