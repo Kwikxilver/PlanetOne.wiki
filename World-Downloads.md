@@ -51,9 +51,9 @@ Tested and working on Minecraft Java Edition version 1.16.1.
 
 3. Launch Minecraft, and you should be able to load the world in Single Player.
 
-# MC Eternal Lite (May - July 2020)
+# MC Eternal Lite (May - Present)
 
-> Originally created as a modpack server for Kwikxilver and friends, this pack was opened up to the wider server in May 2020. It saw some activity before being taken offline. One notable fact is that towards the end, the entirety of all server players had become vampires and the world was basically in perpetual night.
+> Originally created as a modpack server for Kwikxilver and friends, this pack was opened up to the wider server in May 2020.
 
 **World Download (zip):** Unavailable
 
