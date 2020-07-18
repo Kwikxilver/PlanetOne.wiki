@@ -1,3 +1,5 @@
+Planet One has had many iterations over its history. For those interested in our past, or maybe nostalgic players looking for their old bases - this page is for you. It contains links to download every world we have run on the server, and a bit of information about each iteration.
+
 **Quick Links:**
 * [Infinity Evolved](#infinity-evolved----april-2019)
 * [Season 1](#planet-one-season-1-april-2019---february-2020)
