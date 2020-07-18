@@ -1,9 +1,9 @@
 **Quick Links:**
 * [Infinity Evolved](#infinity-evolved----april-2019)
-* Season 1
-* Season 1.5
-* MC Eternal
-* Season 2
+* [Season 1](#planet-one-season-1-april-2019---february-2020)
+* [Season 1.5](#planet-one-season-15-march-2020---april-2020)
+* [MC Eternal Lite](#mc-eternal-lite-may---july-2020)
+* [Season 2 (unavailable)](#planet-one-season-2-may-2020---present)
 
 # Infinity Evolved (? - April 2019)
 
