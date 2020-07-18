@@ -1,5 +1,5 @@
 **Quick Links:**
-* Infinity Evolved
+* [Infinity Evolved](#infinity-evolved----april-2019)
 * Season 1
 * Season 1.5
 * MC Eternal
