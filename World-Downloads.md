@@ -51,19 +51,19 @@ Tested and working on Minecraft Java Edition version 1.16.1.
 
 3. Launch Minecraft, and you should be able to load the world in Single Player.
 
-# MC Eternal Lite (May - Present)
+# MC Eternal Lite (May - August 2020)
 
 > Originally created as a modpack server for Kwikxilver and friends, this pack was opened up to the wider server in May 2020.
 
-**World Download (zip):** Unavailable
+**World Download (zip):** [https://drive.google.com/file/d/1UBo_ZW_7Bp1FkaXw6tw78uoT2hQf1bnb/view?usp=sharing](https://drive.google.com/file/d/1UBo_ZW_7Bp1FkaXw6tw78uoT2hQf1bnb/view?usp=sharing)
 
-**Size:** Unknown
+**Size:** 238 MB
 
 **Modpack link:** [https://www.curseforge.com/minecraft/modpacks/mc-eternal-lite#](https://www.curseforge.com/minecraft/modpacks/mc-eternal-lite#)
 
 **Installation Instructions**
 
-1. Download and unzip, you should find a folder called "pickaxeemoji_world".
+1. Download and unzip, you should find a folder called "world".
 
 2. Open the Saves folder of your MC Eternal Lite instance, and drop the world in there.
 
