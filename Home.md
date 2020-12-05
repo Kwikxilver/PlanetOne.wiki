@@ -1,8 +1,8 @@
 Welcome to the PlanetOne wiki!
 
-This wiki is used to share information and tutorials for the Planet One Minecraft Server.
+This wiki is used to share information and tutorials for the Planet One Minecraft community.
 
-Our current iteration is Season 2, running Java Edition 1.16.1.
+We are currently headquarted in the town of [Icenia](https://discord.gg/YxftWEacjA) in the [CivClassic Minecraft Server](http://civclassic.com/) (mc.civclassic.com).
 
 For immediate support and questions [please join our Discord Server by clicking here.](https://discord.gg/6ggUbJX)
 
