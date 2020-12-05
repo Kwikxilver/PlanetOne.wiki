@@ -5,7 +5,7 @@ Planet One has had many iterations over its history. For those interested in our
 * [Season 1](#planet-one-season-1-april-2019---february-2020)
 * [Season 1.5](#planet-one-season-15-march-2020---april-2020)
 * [MC Eternal Lite](#mc-eternal-lite-may---july-2020)
-* [Season 2 (unavailable)](#planet-one-season-2-may-2020---present)
+* [Season 2](#planet-one-season-2-may-2020---present)
 
 # Infinity Evolved (? - April 2019)
 
@@ -71,6 +71,16 @@ Tested and working on Minecraft Java Edition version 1.16.1.
 
 # Planet One Season 2 (May 2020 - Present)
 
-> The current iteration of Planet One, which focuses on community-building through Towny and realistic economy systems. Season 2 restricts or modifies many aspects of Vanilla gameplay, for example crops and ores can only grow / be found in different biomes to encourage trade.
+> The most recent iteration of Planet One, which focused on community-building through Towny and realistic economy systems. Season 2 restricted or modified many aspects of Vanilla gameplay, for example crops and ores can only grow / be found in different biomes to encourage trade. Closed in December 2020.
 
-No world download available yet.
+**World Download (zip):** [https://drive.google.com/file/d/1cIHZpZHWc3OqBShO97pc58XWJDT7ATPO/view?usp=sharing](https://drive.google.com/file/d/1cIHZpZHWc3OqBShO97pc58XWJDT7ATPO/view?usp=sharing)
+
+**Size:** 1.35 GB
+
+**Installation Instructions**
+
+1. Download and unzip, you should find a folder called "world".
+
+2. Open the Saves folder of your vanilla Minecraft instance, and drop the world in there.
+
+3. The included "world.points" file can either be read by [Voxelmap](https://www.curseforge.com/minecraft/mc-mods/voxelmap) or opened in the text editor of your choice to reveal interesting coordinates saved by the admin.
