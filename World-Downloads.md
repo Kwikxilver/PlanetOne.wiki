@@ -77,6 +77,8 @@ Tested and working on Minecraft Java Edition version 1.16.1.
 
 **Size:** 1.35 GB
 
+Tested and working on Minecraft Java Edition version 1.16.4.
+
 **Installation Instructions**
 
 1. Download and unzip, you should find a folder called "world".
