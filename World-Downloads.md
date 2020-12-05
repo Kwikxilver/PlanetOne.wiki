@@ -69,7 +69,7 @@ Tested and working on Minecraft Java Edition version 1.16.1.
 
 3. Launch MC Eternal Lite, and you should be able to load the world in Single Player.
 
-# Planet One Season 2 (May 2020 - Present)
+# Planet One Season 2 (May 2020 - December 2020)
 
 > The most recent iteration of Planet One, which focused on community-building through Towny and realistic economy systems. Season 2 restricted or modified many aspects of Vanilla gameplay, for example crops and ores can only grow / be found in different biomes to encourage trade. Closed in December 2020.
 
