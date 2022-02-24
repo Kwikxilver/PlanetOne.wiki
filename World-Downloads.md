@@ -6,6 +6,7 @@ Planet One has had many iterations over its history. For those interested in our
 * [Season 1.5](#planet-one-season-15-march-2020---april-2020)
 * [MC Eternal Lite](#mc-eternal-lite-may---july-2020)
 * [Season 2](#planet-one-season-2-may-2020---december-2020)
+* [Season 3](#planet-one-season-3-november-2021---january-2022)
 
 # Infinity Evolved (? - April 2019)
 
@@ -71,7 +72,7 @@ Tested and working on Minecraft Java Edition version 1.16.1.
 
 # Planet One Season 2 (May 2020 - December 2020)
 
-> The most recent iteration of Planet One, which focused on community-building through Towny and realistic economy systems. Season 2 restricted or modified many aspects of Vanilla gameplay, for example crops and ores can only grow / be found in different biomes to encourage trade. Closed in December 2020.
+> An iteration of Planet One which focused on community-building through Towny and realistic economy systems. Season 2 restricted or modified many aspects of Vanilla gameplay, for example crops and ores can only grow / be found in different biomes to encourage trade. Closed in December 2020.
 
 **World Download (zip):** [https://drive.google.com/file/d/1cIHZpZHWc3OqBShO97pc58XWJDT7ATPO/view?usp=sharing](https://drive.google.com/file/d/1cIHZpZHWc3OqBShO97pc58XWJDT7ATPO/view?usp=sharing)
 
@@ -86,3 +87,20 @@ Tested and working on Minecraft Java Edition version 1.16.4.
 2. Open the Saves folder of your vanilla Minecraft instance, and drop the world in there.
 
 3. The included "world.points" file can either be read by [Voxelmap](https://www.curseforge.com/minecraft/mc-mods/voxelmap) or opened in the text editor of your choice to reveal interesting coordinates saved by the admin.
+
+# Planet One Season 3 (November 2021 - January 2022)
+
+> The most recent iteration of Planet One, a vanilla server run by community member Kiddo1 and endorsed by Planet One admins. Closed in January 2022.
+
+**World Download (zip):** [https://drive.google.com/file/d/1wF-YoJ6s6Xs2vLyEZTEpKiKgOTfQ_0Fk/view?usp=sharing](https://drive.google.com/file/d/1wF-YoJ6s6Xs2vLyEZTEpKiKgOTfQ_0Fk/view?usp=sharing)
+
+**Size:** 513 MB
+
+Tested and working on Minecraft Java Edition version 1.18.1
+
+**Installation Instructions**
+
+1. Download and unzip, you should find a folder called "planetoneseason3".
+
+2. Open the Saves folder of your vanilla Minecraft instance, and drop the world in there.
+
