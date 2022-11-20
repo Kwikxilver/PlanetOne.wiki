@@ -90,7 +90,7 @@ Tested and working on Minecraft Java Edition version 1.16.4.
 
 # Planet One Season 3 (November 2021 - January 2022)
 
-> The most recent iteration of Planet One, a vanilla server run by community member Kiddo1 and endorsed by Planet One admins. Closed in January 2022.
+> The third iteration of Planet One, a vanilla server run by community member Kiddo1 and endorsed by Planet One admins. Closed in January 2022.
 
 **World Download (zip):** [https://drive.google.com/file/d/1wF-YoJ6s6Xs2vLyEZTEpKiKgOTfQ_0Fk/view?usp=sharing](https://drive.google.com/file/d/1wF-YoJ6s6Xs2vLyEZTEpKiKgOTfQ_0Fk/view?usp=sharing)
 
@@ -104,3 +104,18 @@ Tested and working on Minecraft Java Edition version 1.18.1
 
 2. Open the Saves folder of your vanilla Minecraft instance, and drop the world in there.
 
+# Planet One Season 4 (February 2022 - November 2022)
+
+> The most recent iteration of Planet One, a vanilla server run by Planet One Admins. Taken offline in November 2022.
+
+**World Download (zip):** [https://drive.google.com/file/d/16n1V_1vmH-1AWsKr7R3-MZqWbAHSHJ52/view?usp=share_link](https://drive.google.com/file/d/16n1V_1vmH-1AWsKr7R3-MZqWbAHSHJ52/view?usp=share_link)
+
+**Size:** 1.04 GB
+
+Tested and working on Minecraft Java Edition version 1.18.2
+
+**Installation Instructions**
+
+1. Download and unzip, you should find a folder called "PlanetOneS4".
+
+2. Open the Saves folder of your vanilla Minecraft instance, and drop the world in there.
