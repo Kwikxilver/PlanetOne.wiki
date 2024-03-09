@@ -7,6 +7,7 @@ Planet One has had many iterations over its history. For those interested in our
 * [MC Eternal Lite](#mc-eternal-lite-may---july-2020)
 * [Season 2](#planet-one-season-2-may-2020---december-2020)
 * [Season 3](#planet-one-season-3-november-2021---january-2022)
+* [All The Mods 8](#planet-one-season-3-november-2021---january-2022)
 
 # Infinity Evolved (? - April 2019)
 
@@ -106,7 +107,7 @@ Tested and working on Minecraft Java Edition version 1.18.1
 
 # Planet One Season 4 (February 2022 - November 2022)
 
-> The most recent iteration of Planet One, a vanilla server run by Planet One Admins. Taken offline in November 2022.
+> A vanilla server run by Planet One Admins. Taken offline in November 2022.
 
 **World Download (zip):** [https://drive.google.com/file/d/16n1V_1vmH-1AWsKr7R3-MZqWbAHSHJ52/view?usp=share_link](https://drive.google.com/file/d/16n1V_1vmH-1AWsKr7R3-MZqWbAHSHJ52/view?usp=share_link)
 
@@ -119,3 +120,19 @@ Tested and working on Minecraft Java Edition version 1.18.2
 1. Download and unzip, you should find a folder called "PlanetOneS4".
 
 2. Open the Saves folder of your vanilla Minecraft instance, and drop the world in there.
+
+# Planet One All The Mods 8 (October 2023 - March 2024)
+
+> An All The Mods 8 modded minecraft server centred around the settlement of Bicoland. Taken offline in November 2022.
+
+**World Download (zip):** [https://drive.google.com/file/d/1S0WielGw4ETGYKSsl1lxaGi5MAhUHAvA/view?usp=sharing](https://drive.google.com/file/d/1S0WielGw4ETGYKSsl1lxaGi5MAhUHAvA/view?usp=sharing)
+
+**Size:** 2.26 GB
+
+Tested and working on [All The Mods 8](https://www.curseforge.com/minecraft/modpacks/all-the-mods-8)
+
+**Installation Instructions**
+
+1. Download and unzip, you should find a folder called "world".
+
+2. Open the Saves folder of your All The Mods 8 Minecraft instance, and drop the world in there.
