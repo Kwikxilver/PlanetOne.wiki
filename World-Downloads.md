@@ -7,7 +7,7 @@ Planet One has had many iterations over its history. For those interested in our
 * [MC Eternal Lite](#mc-eternal-lite-may---july-2020)
 * [Season 2](#planet-one-season-2-may-2020---december-2020)
 * [Season 3](#planet-one-season-3-november-2021---january-2022)
-* [All The Mods 8](#planet-one-season-3-november-2021---january-2022)
+* [All The Mods 8](#planet-one-all-the-mods-8-october-2023---march-2024)
 
 # Infinity Evolved (? - April 2019)
 
