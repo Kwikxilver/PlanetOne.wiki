@@ -1,10 +1,8 @@
-Welcome to the PlanetOne wiki!
+**Welcome to the Planet One wiki!**
 
 This wiki is used to share information and tutorials for the Planet One Minecraft community.
 
-We are not currently running a server or a presence on any other servers. World downloads of past worlds can be obtained from this wiki.
-
-For immediate support and questions [please join our Discord Server by clicking here.](https://discord.gg/6ggUbJX)
+We are currently running a modded Minecraft server for 1.20.1 using our custom [CPWN Pack](https://modrinth.com/modpack/cpwn). For more details, please see [our Modrinth server page here.](https://modrinth.com/server/planet-one)
 
 Have fun!
 - Kwikxilver, Owner
